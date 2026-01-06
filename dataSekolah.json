@@ -1,0 +1,181 @@
+{
+  "kota": "Makassar",
+  "sekolah": {
+    "sd": [
+      {
+        "nama_sekolah": "SD Negeri Unggulan Mongisidi",
+        "kelas": {
+          "1": {
+            "jumlah_siswa": 120,
+            "laki_laki": 62,
+            "perempuan": 58
+          },
+          "2": {
+            "jumlah_siswa": 115,
+            "laki_laki": 60,
+            "perempuan": 55
+          },
+          "3": {
+            "jumlah_siswa": 110,
+            "laki_laki": 57,
+            "perempuan": 53
+          }
+        },
+        "guru": {
+          "laki_laki": 12,
+          "perempuan": 18
+        }
+      },
+      {
+        "nama_sekolah": "SD Inpres Bertingkat Mamajang",
+        "kelas": {
+          "1": {
+            "jumlah_siswa": 100,
+            "laki_laki": 52,
+            "perempuan": 48
+          },
+          "2": {
+            "jumlah_siswa": 98,
+            "laki_laki": 50,
+            "perempuan": 48
+          },
+          "3": {
+            "jumlah_siswa": 95,
+            "laki_laki": 47,
+            "perempuan": 48
+          }
+        },
+        "guru": {
+          "laki_laki": 10,
+          "perempuan": 15
+        }
+      }
+    ],
+    "smp": [
+      {
+        "nama_sekolah": "SMP Negeri 1 Makassar",
+        "kelas": {
+          "1": {
+            "jumlah_siswa": 220,
+            "laki_laki": 110,
+            "perempuan": 110
+          },
+          "2": {
+            "jumlah_siswa": 210,
+            "laki_laki": 105,
+            "perempuan": 105
+          },
+          "3": {
+            "jumlah_siswa": 205,
+            "laki_laki": 100,
+            "perempuan": 105
+          }
+        },
+        "guru": {
+          "laki_laki": 20,
+          "perempuan": 25
+        }
+      },
+      {
+        "nama_sekolah": "SMP Negeri 12 Makassar",
+        "kelas": {
+          "1": {
+            "jumlah_siswa": 200,
+            "laki_laki": 102,
+            "perempuan": 98
+          },
+          "2": {
+            "jumlah_siswa": 195,
+            "laki_laki": 97,
+            "perempuan": 98
+          },
+          "3": {
+            "jumlah_siswa": 190,
+            "laki_laki": 95,
+            "perempuan": 95
+          }
+        },
+        "guru": {
+          "laki_laki": 18,
+          "perempuan": 22
+        }
+      }
+    ],
+    "sma": [
+      {
+        "nama_sekolah": "SMA Negeri 1 Makassar",
+        "kelas": {
+          "1": {
+            "jumlah_siswa": 300,
+            "laki_laki": 145,
+            "perempuan": 155
+          },
+          "2": {
+            "jumlah_siswa": 290,
+            "laki_laki": 140,
+            "perempuan": 150
+          },
+          "3": {
+            "jumlah_siswa": 285,
+            "laki_laki": 138,
+            "perempuan": 147
+          }
+        },
+        "guru": {
+          "laki_laki": 25,
+          "perempuan": 30
+        }
+      }
+    ],
+    "smk": [
+      {
+        "nama_sekolah": "SMK Negeri 3 Makassar",
+        "kelas": {
+          "1": {
+            "jumlah_siswa": 320,
+            "laki_laki": 220,
+            "perempuan": 100
+          },
+          "2": {
+            "jumlah_siswa": 310,
+            "laki_laki": 210,
+            "perempuan": 100
+          },
+          "3": {
+            "jumlah_siswa": 300,
+            "laki_laki": 205,
+            "perempuan": 95
+          }
+        },
+        "guru": {
+          "laki_laki": 30,
+          "perempuan": 18
+        }
+      },
+      {
+        "nama_sekolah": "SMK Telkom Makassar",
+        "kelas": {
+          "1": {
+            "jumlah_siswa": 280,
+            "laki_laki": 190,
+            "perempuan": 90
+          },
+          "2": {
+            "jumlah_siswa": 270,
+            "laki_laki": 185,
+            "perempuan": 85
+          },
+          "3": {
+            "jumlah_siswa": 260,
+            "laki_laki": 180,
+            "perempuan": 80
+          }
+        },
+        "guru": {
+          "laki_laki": 22,
+          "perempuan": 15
+        }
+      }
+    ]
+  }
+}

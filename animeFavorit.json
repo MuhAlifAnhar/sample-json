@@ -1,0 +1,444 @@
+[
+  {
+    "nama": "Solo Leveling Season 2",
+    "genre": ["Action","Fantasy"],
+    "rating": 8.61,
+    "penulis": "Chugong",
+    "sutradara": "Unknown",
+    "jumlah_episode": 24,
+    "studio": "A-1 Pictures"
+  },
+  {
+    "nama": "The Apothecary Diaries Season 2",
+    "genre": ["Drama","Mystery","Romance","Historical"],
+    "rating": 8.91,
+    "penulis": "Towu",
+    "sutradara": "Unknown",
+    "jumlah_episode": 12,
+    "studio": "OLM, Toho Animation"
+  },
+  {
+    "nama": "To Be Hero X",
+    "genre": ["Superhero","Comedy"],
+    "rating": 8.72,
+    "penulis": "Unknown",
+    "sutradara": "Unknown",
+    "jumlah_episode": 10,
+    "studio": "BeDream, Aniplex"
+  },
+  {
+    "nama": "Takopi's Original Sin",
+    "genre": ["Dystopian","Drama"],
+    "rating": 8.79,
+    "penulis": "Taizan 5",
+    "sutradara": "Unknown",
+    "jumlah_episode": 6,
+    "studio": "Studio Enishiya"
+  },
+  {
+    "nama": "Kingdom Season 6",
+    "genre": ["Historical","Action"],
+    "rating": 9.05,
+    "penulis": "Yasuhisa Hara",
+    "sutradara": "Unknown",
+    "jumlah_episode": 13,
+    "studio": "Pierrot"
+  },
+  {
+    "nama": "Lord of Mysteries",
+    "genre": ["Mystery","Fantasy"],
+    "rating": 8.64,
+    "penulis": "B.CMAY PICTURES",
+    "sutradara": "Unknown",
+    "jumlah_episode": 12,
+    "studio": "B.CMAY"
+  },
+  {
+    "nama": "Dr. Stone: Science Future",
+    "genre": ["Sci-Fi","Adventure"],
+    "rating": 8.24,
+    "penulis": "Riichiro Inagaki",
+    "sutradara": "Unknown",
+    "jumlah_episode": 12,
+    "studio": "TMS Entertainment"
+  },
+  {
+    "nama": "Black Butler: Emerald Witch Arc",
+    "genre": ["Dark Fantasy","Mystery","Supernatural"],
+    "rating": 8.23,
+    "penulis": "Yana Toboso",
+    "sutradara": "Unknown",
+    "jumlah_episode": 13,
+    "studio": "Unknown"
+  },
+  {
+    "nama": "Necronomico and the Cosmic Horror Show",
+    "genre": ["Horror","Comedy"],
+    "rating": null,
+    "penulis": "Makoto Uezu",
+    "sutradara": "Masato Matsune",
+    "jumlah_episode": 12,
+    "studio": "Studio Gokumi"
+  },
+  {
+    "nama": "Onmyo Kaiten Re:Birth Verse",
+    "genre": ["Isekai","Adventure"],
+    "rating": null,
+    "penulis": "Hayashi Mori",
+    "sutradara": "Hideya Takahashi",
+    "jumlah_episode": 12,
+    "studio": "David Production"
+  },
+  {
+    "nama": "Future Kid Takara",
+    "genre": ["Educational","Adventure"],
+    "rating": null,
+    "penulis": "Shinji Obara",
+    "sutradara": "Yuta Sano",
+    "jumlah_episode": 11,
+    "studio": "Studio 4°C"
+  },
+  {
+    "nama": "The Fragrant Flower Blooms With Dignity",
+    "genre": ["Romance","Slice of Life"],
+    "rating": 8.62,
+    "penulis": "Unknown",
+    "sutradara": "Unknown",
+    "jumlah_episode": 12,
+    "studio": "CloverWorks"
+  },
+  {
+    "nama": "Dandadan Season 2",
+    "genre": ["Supernatural","Action","Comedy"],
+    "rating": null,
+    "penulis": "Yukinobu Tatsu",
+    "sutradara": "Unknown",
+    "jumlah_episode": 12,
+    "studio": "Unknown"
+  },
+  {
+    "nama": "Sakamoto Days",
+    "genre": ["Action","Comedy"],
+    "rating": null,
+    "penulis": "Yuto Suzuki",
+    "sutradara": "Unknown",
+    "jumlah_episode": 12,
+    "studio": "Unknown"
+  },
+  {
+    "nama": "Gachiakuta",
+    "genre": ["Dark Fantasy","Action"],
+    "rating": null,
+    "penulis": "Kei Urana",
+    "sutradara": "Unknown",
+    "jumlah_episode": 12,
+    "studio": "Bones"
+  },
+  {
+    "nama": "My Hero Academia Finale",
+    "genre": ["Superhero","Action"],
+    "rating": 8.93,
+    "penulis": "Kohei Horikoshi",
+    "sutradara": "Unknown",
+    "jumlah_episode": 25,
+    "studio": "Bones"
+  },
+  {
+    "nama": "Demon Slayer: Infinity Castle Part 1",
+    "genre": ["Action","Supernatural"],
+    "rating": 8.70,
+    "penulis": "Koyoharu Gotouge",
+    "sutradara": "Unknown",
+    "jumlah_episode": 1,
+    "studio": "Ufotable"
+  },
+  {
+    "nama": "Uma Musume: Cinderella Gray",
+    "genre": ["Sports","Slice of Life"],
+    "rating": 8.57,
+    "penulis": "Unknown",
+    "sutradara": "Unknown",
+    "jumlah_episode": 13,
+    "studio": "P.A.Works"
+  },
+  {
+    "nama": "Takopi's Original Sin Movie",
+    "genre": ["Drama"],
+    "rating": null,
+    "penulis": "Taizan 5",
+    "sutradara": "Unknown",
+    "jumlah_episode": 1,
+    "studio": "Studio Enishiya"
+  },
+  {
+    "nama": "Wind Breaker Season 2",
+    "genre": ["Action","Comedy"],
+    "rating": null,
+    "penulis": "Unknown",
+    "sutradara": "Unknown",
+    "jumlah_episode": 12,
+    "studio": "Unknown"
+  },
+  {
+    "nama": "Secrets of the Silent Witch",
+    "genre": ["Magic","Adventure"],
+    "rating": null,
+    "penulis": "Unknown",
+    "sutradara": "Unknown",
+    "jumlah_episode": 12,
+    "studio": "Studio Mother"
+  },
+  {
+    "nama": "Watanare",
+    "genre": ["Romance","Drama"],
+    "rating": null,
+    "penulis": "Unknown",
+    "sutradara": "Unknown",
+    "jumlah_episode": 12,
+    "studio": "Unknown"
+  },
+  {
+    "nama": "Ave Mujica",
+    "genre": ["Music","Psychological"],
+    "rating": null,
+    "penulis": "Unknown",
+    "sutradara": "Unknown",
+    "jumlah_episode": 12,
+    "studio": "Unknown"
+  },
+  {
+    "nama": "Orb",
+    "genre": ["Fantasy","Adventure"],
+    "rating": null,
+    "penulis": "Unknown",
+    "sutradara": "Unknown",
+    "jumlah_episode": 12,
+    "studio": "Unknown"
+  },
+  {
+    "nama": "Anime X",
+    "genre": ["Action"],
+    "rating": null,
+    "penulis": "Author X",
+    "sutradara": "Director X",
+    "jumlah_episode": 12,
+    "studio": "Studio X"
+  },
+  {
+    "nama": "Anime Y",
+    "genre": ["Drama"],
+    "rating": null,
+    "penulis": "Author Y",
+    "sutradara": "Director Y",
+    "jumlah_episode": 13,
+    "studio": "Studio Y"
+  },
+  {
+    "nama": "Blue Lock Season 2",
+    "genre": ["Sports","Psychological"],
+    "rating": 8.75,
+    "penulis": "Muneyuki Kaneshiro",
+    "sutradara": "Shunsuke Ishikawa",
+    "jumlah_episode": 14,
+    "studio": "8bit"
+  },
+  {
+    "nama": "Jujutsu Kaisen Season 3",
+    "genre": ["Action","Dark Fantasy","Supernatural"],
+    "rating": 8.92,
+    "penulis": "Gege Akutami",
+    "sutradara": "Sunghoo Park",
+    "jumlah_episode": 24,
+    "studio": "MAPPA"
+  },
+  {
+    "nama": "Chainsaw Man Movie: Reze Arc",
+    "genre": ["Action","Horror","Drama"],
+    "rating": 8.88,
+    "penulis": "Tatsuki Fujimoto",
+    "sutradara": "Ryuu Nakayama",
+    "jumlah_episode": 1,
+    "studio": "MAPPA"
+  },
+  {
+    "nama": "Frieren Season 2",
+    "genre": ["Fantasy","Adventure","Drama"],
+    "rating": 9.01,
+    "penulis": "Kanehito Yamada",
+    "sutradara": "Keiichiro Saito",
+    "jumlah_episode": 24,
+    "studio": "Madhouse"
+  },
+  {
+    "nama": "Oshi no Ko Season 2",
+    "genre": ["Drama","Psychological","Mystery"],
+    "rating": 8.84,
+    "penulis": "Aka Akasaka",
+    "sutradara": "Daisuke Hiramaki",
+    "jumlah_episode": 13,
+    "studio": "Doga Kobo"
+  },
+  {
+    "nama": "Mushoku Tensei Season 3",
+    "genre": ["Isekai","Fantasy","Drama"],
+    "rating": 8.66,
+    "penulis": "Rifujin na Magonote",
+    "sutradara": "Manabu Okamoto",
+    "jumlah_episode": 24,
+    "studio": "Studio Bind"
+  },
+  {
+    "nama": "Re:Zero Season 3",
+    "genre": ["Isekai","Psychological","Fantasy"],
+    "rating": 8.71,
+    "penulis": "Tappei Nagatsuki",
+    "sutradara": "Masahiro Shinohara",
+    "jumlah_episode": 24,
+    "studio": "White Fox"
+  },
+  {
+    "nama": "Kaiju No. 8 Season 2",
+    "genre": ["Action","Sci-Fi"],
+    "rating": 8.42,
+    "penulis": "Naoya Matsumoto",
+    "sutradara": "Shigeyuki Miya",
+    "jumlah_episode": 12,
+    "studio": "Production I.G"
+  },
+  {
+    "nama": "Spy x Family Season 3",
+    "genre": ["Comedy","Action","Slice of Life"],
+    "rating": 8.60,
+    "penulis": "Tatsuya Endo",
+    "sutradara": "Kazuhiro Furuhashi",
+    "jumlah_episode": 13,
+    "studio": "Wit Studio, CloverWorks"
+  },
+  {
+    "nama": "Tokyo Ghoul Re:Birth",
+    "genre": ["Horror","Psychological","Dark Fantasy"],
+    "rating": 8.30,
+    "penulis": "Sui Ishida",
+    "sutradara": "Shuhei Morita",
+    "jumlah_episode": 12,
+    "studio": "Studio Pierrot"
+  },
+  {
+    "nama": "No Game No Life Season 2",
+    "genre": ["Fantasy","Isekai","Game"],
+    "rating": 8.78,
+    "penulis": "Yuu Kamiya",
+    "sutradara": "Atsuko Ishizuka",
+    "jumlah_episode": 12,
+    "studio": "Madhouse"
+  },
+  {
+    "nama": "Overlord Season 5",
+    "genre": ["Isekai","Dark Fantasy"],
+    "rating": 8.55,
+    "penulis": "Kugane Maruyama",
+    "sutradara": "Naoyuki Ito",
+    "jumlah_episode": 13,
+    "studio": "Madhouse"
+  },
+  {
+    "nama": "Classroom of the Elite Season 4",
+    "genre": ["Psychological","Drama"],
+    "rating": 8.68,
+    "penulis": "Shogo Kinugasa",
+    "sutradara": "Seiji Kishi",
+    "jumlah_episode": 13,
+    "studio": "Lerche"
+  },
+  {
+    "nama": "Sword Art Online: New World Arc",
+    "genre": ["Action","Sci-Fi","Adventure"],
+    "rating": 8.20,
+    "penulis": "Reki Kawahara",
+    "sutradara": "Manabu Ono",
+    "jumlah_episode": 24,
+    "studio": "A-1 Pictures"
+  },
+  {
+    "nama": "Vinland Saga Season 3",
+    "genre": ["Historical","Drama","Action"],
+    "rating": 9.00,
+    "penulis": "Makoto Yukimura",
+    "sutradara": "Shuhei Yabuta",
+    "jumlah_episode": 24,
+    "studio": "MAPPA"
+  },
+  {
+    "nama": "Mob Psycho 100: Final Movie",
+    "genre": ["Supernatural","Comedy","Drama"],
+    "rating": 8.85,
+    "penulis": "ONE",
+    "sutradara": "Yuzuru Tachikawa",
+    "jumlah_episode": 1,
+    "studio": "Bones"
+  },
+  {
+    "nama": "Black Clover: Kingdom Reborn",
+    "genre": ["Action","Fantasy"],
+    "rating": 8.33,
+    "penulis": "Yuki Tabata",
+    "sutradara": "Tatsuya Yoshihara",
+    "jumlah_episode": 12,
+    "studio": "Pierrot"
+  },
+  {
+    "nama": "Fairy Tail: Next Generation",
+    "genre": ["Adventure","Fantasy"],
+    "rating": 8.10,
+    "penulis": "Hiro Mashima",
+    "sutradara": "Shinji Ishihira",
+    "jumlah_episode": 25,
+    "studio": "A-1 Pictures"
+  },
+  {
+    "nama": "Attack on Titan: Aftermath",
+    "genre": ["Action","Drama"],
+    "rating": 9.10,
+    "penulis": "Hajime Isayama",
+    "sutradara": "Yuichiro Hayashi",
+    "jumlah_episode": 1,
+    "studio": "MAPPA"
+  },
+  {
+    "nama": "One Punch Man Season 3",
+    "genre": ["Action","Comedy"],
+    "rating": 8.70,
+    "penulis": "ONE",
+    "sutradara": "Chikara Sakurai",
+    "jumlah_episode": 12,
+    "studio": "J.C.Staff"
+  },
+  {
+    "nama": "Boruto: Blue Vortex",
+    "genre": ["Action","Adventure"],
+    "rating": 7.95,
+    "penulis": "Masashi Kishimoto",
+    "sutradara": "Noriyuki Abe",
+    "jumlah_episode": 24,
+    "studio": "Pierrot"
+  },
+  {
+    "nama": "Fire Force Final Season",
+    "genre": ["Action","Supernatural"],
+    "rating": 8.40,
+    "penulis": "Atsushi Ohkubo",
+    "sutradara": "Yuki Yase",
+    "jumlah_episode": 24,
+    "studio": "David Production"
+  },
+  {
+    "nama": "Erased: Reminiscence",
+    "genre": ["Mystery","Drama","Thriller"],
+    "rating": 8.55,
+    "penulis": "Kei Sanbe",
+    "sutradara": "Tomohiko Ito",
+    "jumlah_episode": 12,
+    "studio": "A-1 Pictures"
+  }
+]
+

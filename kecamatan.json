@@ -1,0 +1,190 @@
+[
+  {
+    "kecamatan": "Biringkanaya",
+    "kelurahan": [
+      {
+        "nama": "Paccerakkang",
+        "rw": 12,
+        "rt": 96,
+        "jumlah_kk": 6800,
+        "jumlah_warga": 27500,
+        "jumlah_laki_laki": 13700,
+        "jumlah_perempuan": 13800
+      },
+      {
+        "nama": "Bulurokeng",
+        "rw": 9,
+        "rt": 72,
+        "jumlah_kk": 5400,
+        "jumlah_warga": 21800,
+        "jumlah_laki_laki": 10800,
+        "jumlah_perempuan": 11000
+      },
+      {
+        "nama": "Katimbang",
+        "rw": 7,
+        "rt": 58,
+        "jumlah_kk": 4200,
+        "jumlah_warga": 17000,
+        "jumlah_laki_laki": 8400,
+        "jumlah_perempuan": 8600
+      }
+    ]
+  },
+  {
+    "kecamatan": "Tamalanrea",
+    "kelurahan": [
+      {
+        "nama": "Tamalanrea",
+        "rw": 10,
+        "rt": 84,
+        "jumlah_kk": 6100,
+        "jumlah_warga": 24500,
+        "jumlah_laki_laki": 12100,
+        "jumlah_perempuan": 12400
+      },
+      {
+        "nama": "Buntusu",
+        "rw": 8,
+        "rt": 65,
+        "jumlah_kk": 4800,
+        "jumlah_warga": 19800,
+        "jumlah_laki_laki": 9800,
+        "jumlah_perempuan": 10000
+      },
+      {
+        "nama": "Kapasa",
+        "rw": 6,
+        "rt": 50,
+        "jumlah_kk": 3900,
+        "jumlah_warga": 15500,
+        "jumlah_laki_laki": 7600,
+        "jumlah_perempuan": 7900
+      }
+    ]
+  },
+  {
+    "kecamatan": "Panakkukang",
+    "kelurahan": [
+      {
+        "nama": "Karampuang",
+        "rw": 9,
+        "rt": 75,
+        "jumlah_kk": 5600,
+        "jumlah_warga": 22500,
+        "jumlah_laki_laki": 11200,
+        "jumlah_perempuan": 11300
+      },
+      {
+        "nama": "Masale",
+        "rw": 7,
+        "rt": 60,
+        "jumlah_kk": 4500,
+        "jumlah_warga": 18200,
+        "jumlah_laki_laki": 9000,
+        "jumlah_perempuan": 9200
+      },
+      {
+        "nama": "Pandang",
+        "rw": 8,
+        "rt": 68,
+        "jumlah_kk": 5100,
+        "jumlah_warga": 20500,
+        "jumlah_laki_laki": 10100,
+        "jumlah_perempuan": 10400
+      }
+    ]
+  },
+  {
+    "kecamatan": "Rappocini",
+    "kelurahan": [
+      {
+        "nama": "Banta-Bantaeng",
+        "rw": 6,
+        "rt": 48,
+        "jumlah_kk": 3800,
+        "jumlah_warga": 15000,
+        "jumlah_laki_laki": 7400,
+        "jumlah_perempuan": 7600
+      },
+      {
+        "nama": "Tidung",
+        "rw": 7,
+        "rt": 55,
+        "jumlah_kk": 4200,
+        "jumlah_warga": 16800,
+        "jumlah_laki_laki": 8300,
+        "jumlah_perempuan": 8500
+      }
+    ]
+  },
+  {
+    "kecamatan": "Tamalate",
+    "kelurahan": [
+      {
+        "nama": "Mangasa",
+        "rw": 8,
+        "rt": 66,
+        "jumlah_kk": 4900,
+        "jumlah_warga": 20000,
+        "jumlah_laki_laki": 9900,
+        "jumlah_perempuan": 10100
+      },
+      {
+        "nama": "Pa'baeng-baeng",
+        "rw": 6,
+        "rt": 52,
+        "jumlah_kk": 4100,
+        "jumlah_warga": 16500,
+        "jumlah_laki_laki": 8100,
+        "jumlah_perempuan": 8400
+      }
+    ]
+  },
+  {
+    "kecamatan": "Tallo",
+    "kelurahan": [
+      {
+        "nama": "Pannampu",
+        "rw": 6,
+        "rt": 44,
+        "jumlah_kk": 3760,
+        "jumlah_warga": 16697,
+        "jumlah_laki_laki": 8420,
+        "jumlah_perempuan": 8277
+      },
+      {
+        "nama": "Ujung Pandang Baru",
+        "rw": 5,
+        "rt": 40,
+        "jumlah_kk": 3400,
+        "jumlah_warga": 14500,
+        "jumlah_laki_laki": 7200,
+        "jumlah_perempuan": 7300
+      }
+    ]
+  },
+  {
+    "kecamatan": "Ujung Pandang",
+    "kelurahan": [
+      {
+        "nama": "Sawerigading",
+        "rw": 4,
+        "rt": 32,
+        "jumlah_kk": 2800,
+        "jumlah_warga": 11000,
+        "jumlah_laki_laki": 5400,
+        "jumlah_perempuan": 5600
+      },
+      {
+        "nama": "Losari",
+        "rw": 3,
+        "rt": 28,
+        "jumlah_kk": 2500,
+        "jumlah_warga": 9800,
+        "jumlah_laki_laki": 4800,
+        "jumlah_perempuan": 5000
+      }
+    ]
+  }
+]
